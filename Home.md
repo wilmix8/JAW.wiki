@@ -4,7 +4,7 @@ Welcome to the J- wiki!
 J@
 ==
 
-It  is invented  in jdollar for  MobileAPPS,walletapps by wilmix jemin j at nov 2016.
+It  is a  Programming  Language invented  in jdollar for  MobileAPPS,walletapps by wilmix jemin j at nov 2016.
 
 
 
