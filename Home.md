@@ -1,14 +1,14 @@
-Welcome to the J- wiki!
+Welcome to the JAW wiki!
 =======================
 
-J@
+JAW
 ==
 
 It  is a  Programming  Language invented  in jdollar for  MobileAPPS,walletapps by wilmix jemin j at nov 2016.
 
 
 
-J@  has  five  modules  they are given below
+JAW  has  five  modules  they are given below
 
 
 a) J@  
