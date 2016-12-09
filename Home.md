@@ -1,11 +1,11 @@
 Welcome to the JAW wiki!
 =======================
-
 JAW
 ==
 
-It  is a  Programming  Language invented  in jdollar for  MobileAPPS,walletapps by wilmix jemin j at nov 2016.
+It  is invented  in WEB for  MobileAPPS,walletapps by wilmix jemin j at nov 2016.
 
+JAW   is  otherwise  known  as  JeminApps  for  Mobile Webpages.
 
 
 JAW  has  five  modules  they are given below
@@ -25,7 +25,7 @@ Advantages:
 ===========
 
 
-A) used  with  JDollar,jstar, cweb,etc   with mobiles  and wallet
+A) used  with  WEB,jstar, cweb,etc   with mobiles  and wallet
 
 
 b)  Used   in creating   design and templates.
